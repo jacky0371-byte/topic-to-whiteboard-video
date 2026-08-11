@@ -1,0 +1,4 @@
+interface:
+  display_name: "完整主题手绘视频"
+  short_description: "从主题、文案或录音生成带双比例封面、口播和中文字幕的完整手绘视频"
+  default_prompt: "Use $topic-to-whiteboard-video to turn “为什么越努力越焦虑” into a complete narrated hand-drawn video with matching 16:9 and 4:3 covers and Chinese subtitles."

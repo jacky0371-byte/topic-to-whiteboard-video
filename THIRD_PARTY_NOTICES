@@ -1,0 +1,60 @@
+Topic to Whiteboard Video — third-party notices
+
+1. Bundled component: Whiteboard Video Engine
+
+The files under scripts/vendor/whiteboard_skill are adapted from Whiteboard
+Video Engine and are redistributed under the MIT License.
+
+Source: https://github.com/gnipbao/whiteboard-video-engine
+
+The vendored copy is based on the public MIT-licensed source from the
+repository above and contains local adaptations. No immutable upstream commit
+is claimed because the previously recorded revision is no longer resolvable in
+the public upstream history. Local adaptations include the ordered multi-object
+layout workflow, layout rendering integration, and related CLI changes.
+
+Copyright (c) 2026 Whiteboard Video Engine contributors
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. Workflow inspiration: Gimi Illustration
+
+The topic-to-illustration concept and some high-level workflow inspiration came
+from the Gimi Illustration project. No Gimi source files, prompt templates,
+character assets, or runtime dependencies are bundled in this Skill. The
+illustration specification in this Skill was independently written for
+animation-ready whiteboard production.
+
+3. Independently implemented finishing workflow
+
+The cover timing, narration delay, SRT shifting, Pillow subtitle rendering, and
+FFmpeg composition in scripts/finish_video.py are original implementation in
+this project. No source files from the installed 口播成片 Skill are bundled.
+
+4. Project-created AI-generated hand cursor
+
+scripts/vendor/whiteboard_skill/assets/hands/female.png was generated
+specifically for this project with OpenAI image generation on 2026-08-11. It
+was generated from a text-only prompt on a chroma-key background, with no input
+or reference image, and its background was removed locally. To the extent any
+copyright or related rights subsist in this asset, it is distributed under the
+project's MIT License. The asset does not grant rights in any third-party name,
+likeness, trademark, or other protected subject matter.
